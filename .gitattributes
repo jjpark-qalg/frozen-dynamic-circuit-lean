@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.kmx -text
+*.kmb binary
+circuit/SHA256SUMS -text
+circuit/segments.tsv -text

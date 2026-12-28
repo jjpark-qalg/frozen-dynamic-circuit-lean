@@ -1,0 +1,27 @@
+Certifying a Frozen Dynamic Quantum Circuit with Deferred Corrections in Lean
+Copyright 2026 Jung Jun Park
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This work builds on google-deepmind/formal-quantum-computation, commit
+489edc7039aa4cdded53724b39ea90e33d2c88b4, Copyright 2026 Google LLC, Apache License 2.0.
+That repository is not included here; scripts/setup.sh downloads it.  The following files contain
+material from it:
+
+* lean/QuantumComputationSpecs/A5MSpec/Prelude.lean
+    Lines 1-101 of QuantumComputationSpecs/Primitives/Arcsin.lean, unchanged, with a closing part added.
+* lean/QuantumComputationSpecs/A5MProof/Main.lean
+    The problem file QuantumComputationSpecs/Primitives/Arcsin.lean, modified: its open definitions are
+    filled, its two theorems are proved, two abbreviations are marked `noncomputable`, and the
+    definitions of lines 45-98 are imported from Prelude.lean instead.
+* lean/QuantumComputationSpecs/A5MSpec/M/A5Q/Defs.lean
+    Repeats the definitions arcsinTCount, arcsinSpacetime and SatisfiesArcsinSpacetimeBound of the problem
+    file over our own program.
+* lean/QuantumComputationSpecs/A5MSpec/M/LP1Spec/Sound.lean
+* lean/QuantumComputationSpecs/A5MSpec/M/A5Q/Sound.lean
+    The section KetCopy of each file reproduces private lemmas of QuantumComputation/Circuits/Toffoli.lean;
+    `private` was removed and the namespace changed.
+* lean/QuantumComputationSpecs/A5MSpec/M/LP1Proof/Pieces.lean
+    The lemma conj_add_conj_eq' is a copy of a private lemma of QuantumComputation/Circuits/Toffoli.lean.
+
+This is not a Google product and is not endorsed by Google.
