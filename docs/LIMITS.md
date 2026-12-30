@@ -7,14 +7,14 @@
 * **The boundary audit** in the paper is a measurement by Python programs, not a Lean theorem. The programs are not in
   this repository.
 * **The reduction to a reversible circuit** (Appendix B.2 of the paper) is proved on paper only.
-* **Scope.** One circuit, at 25-bit precision. The chain rule covers the circuit's gate set only; no Hadamard gate may
-  stand between a measurement and its correction. At other precisions a generic table circuit is used, and its cost is
+* **Scope.** One circuit, at 25-bit precision. The chain rule covers the circuit's gate set only; the
+  instruction list may contain no Hadamard gate. At other precisions a generic table circuit is used, and its cost is
   not bounded.
 * **Form of the solution.** The benchmark's rule documents that we read do not say whether each of these choices is
   intended; the judging tool accepts them.
   * Two open definitions are filled by `noncomputable abbrev`, and two abbreviations of the problem file carry the
     keyword `noncomputable`.
-  * The definitions of the problem file sit in a shared module, `A5MSpec/Prelude.lean`.
+  * The definitions of the problem file that precede the open ones sit in a shared module, `A5MSpec/Prelude.lean`.
   * The program stores all measurement outcomes in one classical variable, as a tree, and branches on the precision.
   * The solution spans 544 modules, two of which use `meta import`.
 * **Deliberate `sorry`.** `A5MExtra/M/G5WalkSpec/Chain.lean` and `Blocks.lean` record three false statements, whose

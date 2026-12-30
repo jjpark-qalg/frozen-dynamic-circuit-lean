@@ -6,9 +6,9 @@ development version of the files. "Official" means accepted by the tool against 
 
 | Paper | Lean name | File | Evidence |
 |---|---|---|---|
-| Definition 1, debt judgment | `RealizesWithDebt`, `Ignores` | `A5MSpec/M/LP1Proof/Debt.lean` | definition |
+| Definition 1, debt judgment | `RealizesWithDebt`, `Ignores`; `Supp` | `A5MSpec/M/LP1Proof/Debt.lean`; `A5MSpec/M/LP1Spec/Sound.lean` | definition |
 | Definition 2, run, residual, validity | `runG`, `validG`, `extDebt`, `outDebt`, `wrG` | `A5MSpec/M/G5P1Spec/Sim.lean` | definition |
-| Translation; form check | `translateG`; `wfG` | `A5MSpec/M/G5P1Spec/GKmb.lean` | definition |
+| Translation; form check | `translateG`; `wfG` | `A5MSpec/M/G5P1Spec/GKmb.lean`, `A5MSpec/M/LP1Spec/Kmb.lean` | definition |
 | Lemma 1, deferred measurement | `hmrDeferred_realizesWithDebt` | `A5MSpec/M/LP1Proof/Pieces.lean` | Lean |
 | Rules G1–G4 | `realizesWithDebt_seq`, `_frame`, `_congr_out`, `_congr_in` | `A5MSpec/M/LP1Proof/Debt.lean` | Lean, tool |
 | Rule G5 | `realizesCleanSubroutine_of_cleanOn` | `A5MSpec/M/LP1Proof/Debt.lean` | Lean, tool |
@@ -21,15 +21,15 @@ development version of the files. "Official" means accepted by the tool against 
 | **Theorem 3**, table equals the integer model | `zC_eq_z40Fin_on_valid`; `zRegFin_eq_z40Fin`, `zReg_eq_z40` | `A5MProof/M/A2BTProof/Full.lean`; `A5MSpec/M/G4BrProof/Bridge.lean` | Lean, tool |
 | **Theorem 3**, accuracy of the model | `accurate_all` | `A5MProof/M/LP2CGEN2/SolutionAll.lean` | Lean, tool |
 | **Theorem 4, transport** | `program_realizes`; `program_count_T`, `program_count_TOFF`, `program_spacetime` | `A5MProof/M/A4Proof/Corr.lean`; `A5MSpec/M/A4Proof/Cost.lean` | Lean, tool |
-| Steps of transport | `translateG_ren`; `realizesCleanSubroutine_tree`, `count_tree` | `A5MSpec/M/A4Proof/RenSyn.lean`; `A5MSpec/M/G2CPS/Transfer.lean` | Lean |
+| Steps of transport | `translateG_ren`; `chain_VF`; `realizesCleanSubroutine_tree`, `count_tree` | `A5MSpec/M/A4Proof/RenSyn.lean`; `A5MSpec/M/A4Proof/Ren.lean`; `A5MSpec/M/G2CPS/Transfer.lean` | Lean |
 | **Theorem 5, benchmark theorems** | `arcsin_correctness`, `arcsin_k25_const_cost` | `A5MProof/Main.lean` | Lean, official |
 | Theorem 5, other precisions | `arcsin_correctness_general` | `A5MProof/M/A5Q/Solution.lean` | Lean, tool |
 | List of Figure 1 | `lA_valid` | `A5MExtra/M/G5P1Proof/Chain.lean` | Lean |
 | List of refutation 1 under the chain rule | `cex_premises`, `cex_debt_meas_time`, `cex_old_reading_invalid` | `A5MExtra/M/G5P1Proof/Chain.lean` | Lean |
-| Refutations 1–3 (Table 5) | `not_chain_gen`, `not_walk_load`; `block_count_TOFF_false` | `A5MExtra/M/facts_g5walka/Final.lean`; `TOFFProbe.lean` | Lean |
-| Refutation 4 (Table 5) | `naiveG5'_false` | `A5MSpec/M/G3Lift/Solution.lean`, `LiftNaive.lean` | Lean, tool |
+| Refutations 1–3 (Table 4) | `not_chain_gen`, `not_walk_load`; `block_count_TOFF_false` | `A5MExtra/M/facts_g5walka/Final.lean`; `TOFFProbe.lean` | Lean |
+| Refutation 4 (Table 4) | `naiveG5'_false` | `A5MSpec/M/G3Lift/Solution.lean`, `LiftNaive.lean` | Lean, tool |
 | The Lean list is the circuit file; counts | `body`; `#guard` checks | `A5MSpec/M/G5P2Spec/Body.lean`; `A5MExtra/M/G5P2Spec/Check.lean`, `EmitKmx.lean` | hashing and testing |
-| Boundary audit (Tables 4 and 6) | — | not in this repository | measured |
+| Boundary audit (Table 5) | — | not in this repository | measured |
 | Reduction to a reversible circuit (Appendix B.2) | — | — | paper proof |
 
 ## Folder names

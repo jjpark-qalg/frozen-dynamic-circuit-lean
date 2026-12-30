@@ -36,8 +36,8 @@ theorem chain_meas {n : ℕ} (l : List GInstr) (out : ℕ → BitAssignment n �
 
 /-! ## The refuted list satisfies the premises and gets the right debt
 
-Wires `w0 = 0`, `wa = 1`, `w2 = 2` of the
-108-wire the circuit numbering, list `[X w0, HMR 1 wa, X w0]`, record function `rec = β w0 * β w2`, valid
+Wires `w0 = 0`, `wa = 1`, `w2 = 2` in the
+108-wire numbering of the circuit, list `[X w0, HMR 1 wa, X w0]`, record function `rec = β w0 * β w2`, valid
 inputs `SE β ↔ β wa = (β w0 + 1) * β w2`, sample inputs `e1 = (w0 = 1)`, `e2 = (w0 = 1, w2 = 1)`.
 All proved below without `sorry`. -/
 

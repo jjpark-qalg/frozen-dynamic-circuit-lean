@@ -1,6 +1,25 @@
 # Results of the author's runs
 
-One desktop computer, 16 threads, at most 10 GiB of memory per step. All times are single measurements.
+One desktop computer, 16 threads. All times are single measurements.
+
+## The files of this repository
+
+Run on 2026-12-30 and 31 from an empty directory, with the scripts in `scripts/`. To limit memory, the modules were built
+in groups with `lake build` before `build.sh all`.
+
+| Check | Result |
+|---|---|
+| `setup.sh` | ok, 94 s |
+| Build of all 544 modules of the solution | ok, 6,297 s in total, up to five modules at a time |
+| Chain rule and worked examples, refutations 1–4, static checks | built |
+| Axioms of both benchmark theorems | `propext`, `Classical.choice`, `Quot.sound` |
+| Lean circuit data against `circuit.kmx` | `ALL_EQUAL` |
+| Judgment of the two benchmark theorems (`judge.sh`) | return code 0, "Your solution is okay!", 13,676 s |
+| `leanchecker` on the 544 modules | all return code 0 |
+
+## The development version
+
+The paper reports the numbers of these earlier runs, with at most 10 GiB of memory per step.
 
 | Item | Value |
 |---|---|
@@ -13,15 +32,8 @@ One desktop computer, 16 threads, at most 10 GiB of memory per step. All times a
 | `leanchecker` on the 544 modules | all return code 0, 13,717 s in total, at most 7.6 GiB |
 | Build of `A5MProof` | 10,761 s in total, at most 6.3 GiB |
 
-These runs were made on the development version of the files. The 544 modules of the solution (`A5MSpec`, `A5MProof`)
-differ from it only in comments: removing the comments from both gives the same text.
+The 544 modules of the solution (`A5MSpec`, `A5MProof`) in this repository differ from the development version only in
+comments: removing the comments from both gives the same text.
 
 The files of `A5MExtra` are outside the solution. Compared with the development version, their imports were changed, and
 two unproved statements that no refutation uses, with their definitions, were left out.
-
-| Check of the files of this repository | Result (2026-12-28) |
-|---|---|
-| `A5MExtra`: chain rule, static checks, refutations 1–3 | built; axioms `propext`, `Classical.choice`, `Quot.sound` |
-| Refutation 4, `body_closed`, gate count | built |
-| Lean circuit data against `circuit.kmx` | `ALL_EQUAL` |
-| Build of all 544 modules, judgment, axioms | **to be filled in before release** |

@@ -1,7 +1,6 @@
 # Certifying a Frozen Dynamic Quantum Circuit with Deferred Corrections in Lean
 
-Lean 4 development and circuit file for the paper of the same title by **Jung Jun Park**
-(Independent Researcher, Seoul). arXiv: *to be added*.
+Lean 4 development and circuit file for the arXiv paper of the same title.
 
 Measurement-based uncomputation erases an ancilla by a mid-circuit measurement, which may leave a sign on the
 state. This repository proves, in Lean, that a fixed circuit whose sign corrections come only after many later
@@ -18,8 +17,7 @@ gates is correct, without editing the circuit.
 
 The proved theorems use only the axioms `propext`, `Classical.choice` and `Quot.sound`, and no `native_decide`; the three
 false statements are recorded with `sorry` and refuted.
-The benchmark's own judging tool accepted both benchmark theorems against the unchanged problem file. The author made
-that run on the development version, whose code is the same. See [docs/RESULTS.md](docs/RESULTS.md) for the record and [docs/LIMITS.md](docs/LIMITS.md) for
+The benchmark's own judging tool accepted both benchmark theorems against the unchanged problem file. See [docs/RESULTS.md](docs/RESULTS.md) for the record and [docs/LIMITS.md](docs/LIMITS.md) for
 what is *not* proved. The circuit is not the cheapest known one for this problem, and cost is not the point here.
 
 ## Contents

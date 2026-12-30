@@ -8,4 +8,5 @@ authors:
     affiliation: Independent Researcher
     email: hyok07@gmail.com
 license: Apache-2.0
+repository-code: "https://github.com/jjpark-qalg/frozen-dynamic-circuit-lean"
 version: "1.0.0"

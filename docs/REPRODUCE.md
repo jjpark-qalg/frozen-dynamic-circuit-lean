@@ -23,7 +23,8 @@ bash scripts/build.sh DIR all        # the benchmark solution, 544 modules
 ```
 
 `all` takes several hours. The heaviest steps are the 16 files `A2BTProof/HybCases*.lean`, about 215 s and 6 GiB each. If
-memory is short, set `LEAN_NUM_THREADS` to a small number.
+memory is short, set `LEAN_NUM_THREADS` to a small number. The author built at most five modules at a time, and these 16
+files two at a time, on a machine with 17 GiB of memory.
 
 ## 3. Judge
 
