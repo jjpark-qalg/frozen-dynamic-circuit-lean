@@ -1,7 +1,7 @@
 # How to reproduce
 
 You need Linux, `git`, Python 3 and [`elan`](https://leanprover-community.github.io/get_started.html). The first setup
-downloads Mathlib's build cache.
+downloads Mathlib's build cache. The scripts use GNU tools such as `sha256sum` and were run on Ubuntu 24.04 only.
 
 ## 1. Setup
 
@@ -22,9 +22,10 @@ bash scripts/build.sh DIR checks     # static checks of the circuit data
 bash scripts/build.sh DIR all        # the benchmark solution, 544 modules
 ```
 
-`all` takes several hours. The heaviest steps are the 16 files `A2BTProof/HybCases*.lean`, about 215 s and 6 GiB each. If
-memory is short, set `LEAN_NUM_THREADS` to a small number. The author built at most five modules at a time, and these 16
-files two at a time, on a machine with 17 GiB of memory.
+`all` takes several hours. The heaviest steps are the 16 files `A2BTProof/HybCases*.lean`, about 215 s and 6 GiB each.
+Modules are built in parallel, so set `LEAN_NUM_THREADS` to a small number unless there is memory for many of them at
+once. The author built at most five modules at a time, and these 16 files two at a time, on a machine with 17 GiB of
+memory.
 
 ## 3. Judge
 
