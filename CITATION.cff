@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this work, please cite the paper (arXiv number to be added)."
+message: "If you use this work, please cite the paper, arXiv:2612.49592."
 title: "Certifying a Frozen Dynamic Quantum Circuit with Deferred Corrections in Lean"
 type: software
 authors:
@@ -10,3 +10,13 @@ authors:
 license: Apache-2.0
 repository-code: "https://github.com/jjpark-qalg/frozen-dynamic-circuit-lean"
 version: "1.0.0"
+preferred-citation:
+  type: article
+  title: "Certifying a Frozen Dynamic Quantum Circuit with Deferred Corrections in Lean"
+  authors:
+    - family-names: Park
+      given-names: "Jung Jun"
+  year: 2026
+  month: 12
+  journal: "arXiv preprint arXiv:2612.49592"
+  url: "https://arxiv.org/abs/2612.49592"

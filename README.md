@@ -1,6 +1,6 @@
 # Certifying a Frozen Dynamic Quantum Circuit with Deferred Corrections in Lean
 
-Lean 4 development and circuit file for the arXiv paper of the same title.
+Lean 4 development and circuit file for the paper of the same title, [arXiv:2612.49592](https://arxiv.org/abs/2612.49592).
 
 Measurement-based uncomputation erases an ancilla by a mid-circuit measurement, which may leave a sign on the
 state. This repository proves, in Lean, that a fixed circuit whose sign corrections come only after many later
